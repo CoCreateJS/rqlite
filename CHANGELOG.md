@@ -1,3 +1,10 @@
+## [3.0.2](https://github.com/CoCreateJS/rqlite/compare/v3.0.1...v3.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([9dec30f](https://github.com/CoCreateJS/rqlite/commit/9dec30ff29be8c64e38074b45034399265064e87))
+
 ## [3.0.1](https://github.com/CoCreateJS/rqlite/compare/v3.0.0...v3.0.1) (2026-12-10)
 
 
